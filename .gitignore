@@ -1,0 +1,22 @@
+# Environment files (real secrets must never be committed)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+build/
+dist/
+**/build/
+**/dist/
+.react-router/
+**/.react-router/
+*.tsbuildinfo
+
+# Local uploads and logs
+server/uploads/
+*.log
